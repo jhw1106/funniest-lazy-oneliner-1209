@@ -8,4 +8,4 @@ One original one-line joke about being lazy, for [The Funniest Lazy One-Liner](h
 
 The line:
 
-> I finally ran a marathon — in my dreams. I woke up exhausted, demanded a medal, and went back to bed.
+> I finally ran a marathon — in my dreams. I woke up exhausted, demanded a medal, and took a nap to recover.

@@ -15,7 +15,7 @@ import sys
 
 LINE = (
     "I finally ran a marathon \u2014 in my dreams. "
-    "I woke up exhausted, demanded a medal, and went back to bed."
+    "I woke up exhausted, demanded a medal, and took a nap to recover."
 )
 
 MAX_CHARS = 200
